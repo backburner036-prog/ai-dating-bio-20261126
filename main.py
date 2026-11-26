@@ -28,6 +28,8 @@ at the end, fresh angle:
 from pathlib import Path
 
 TEXT = "My red flags: I finish your sentences, remember your 3 a.m. typos, and rated our first date 4.2 stars before it happened."
+# Format "My red flags:" frames the bio as a self-aware confession, not a feature list.
+# Note: 121 chars sits well under the 180-char cap, leaving room for the punch to land.
 
 OUT = Path("/output/entry.txt")
 
